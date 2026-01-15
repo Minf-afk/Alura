@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alura", "Alura\Alura.csproj", "{89DF0A48-C8CC-4EAE-8EA4-2873AA37E3C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89DF0A48-C8CC-4EAE-8EA4-2873AA37E3C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89DF0A48-C8CC-4EAE-8EA4-2873AA37E3C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89DF0A48-C8CC-4EAE-8EA4-2873AA37E3C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89DF0A48-C8CC-4EAE-8EA4-2873AA37E3C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F8FDE333-80D2-44EB-8130-80477100269D}
+	EndGlobalSection
+EndGlobal
