@@ -3,6 +3,8 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Media;
+using System.Threading;
 using System.Threading.Tasks;
 
 namespace Alura
@@ -24,12 +26,22 @@ namespace Alura
             Console.WriteLine(nomeDoPrograma);
             Console.WriteLine(mensagemDeBoasVindas);
 
+            void ExibirMenu() 
+            { 
             Console.WriteLine("\nDigite 1 para que o Dustin cante para a Suzy: ");
             Console.WriteLine("Digite 2 para o Will voltar do mundo invertido: ");
             Console.WriteLine("Digite 3 para que o Hopper deixe o Mike ficar mais tempo com a On: ");
             Console.WriteLine("Digite 4 para a On derrotar um Demogorgon: ");
             Console.WriteLine("Digite 5 para salvar a Max do Vecna: ");
             Console.WriteLine("Digite 6 para sair do mundo invertido: ");
+
+            }
+
+            void TocarMusica(string caminho)
+            {
+                SoundPlayer player = new SoundPlayer();
+                player.Play();
+            }
 
             Console.WriteLine("\nDigite a sua opção : \n");
 
@@ -38,19 +50,66 @@ namespace Alura
 
             switch (opcaoEscolhida)
             {
-                case 1: Console.WriteLine("\nVocê escolheu a opção 1");
+                case 1: DustinSuzy();
                     break;
-                case 2: Console.WriteLine("Você escolheu a opção 2");
+                case 2: WillRetorno();
                     break;
-                case 3: Console.WriteLine("Você escolheu a opção 3");
+                case 3: HopperOpressor();
                     break;
-                case 4: Console.WriteLine("Você escolheu a opção 4");
+                case 4: OnPower();
                     break;
-                case 5: Console.WriteLine("Você escolheu a opção 5");
+                case 5: SalvandoMax();
                     break;
-                case 6: Console.WriteLine("Você escolheu a opção 6");
+                case 6: SairMundo();
                     break;
             }
+
+            void DustinSuzy()
+            {
+                Console.Clear();
+                Console.WriteLine("Se prepare para um grande show!!\n");
+                
+                Thread.Sleep(5000);
+
+            }
+
+            void WillRetorno()
+            {
+                Console.Clear();
+                Console.WriteLine("Will sente o arrepio, cai no chão --- mas volta do mundo invertido!");
+                Thread.Sleep(4000);
+                Console.ReadKey();
+                ExibirMenu();
+            }
+
+            void HopperOpressor()
+            {
+                Console.WriteLine();
+            }
+
+            void OnPower()
+            {
+                Console.WriteLine();
+            }
+
+            void SalvandoMax()
+            {
+                Console.Clear();
+                Console.WriteLine("Lucas aperta o toca fita...");
+                TocarMusica("Kate_Bush_-_Running_Up_That_Hill_Stranger_Things_Naxsy_Remix__mp3.pm_");
+                Thread.Sleep(15000);
+                Console.WriteLine("Max se salva do Vecna");
+                Console.ReadKey();
+                Console.Clear();
+                ExibirMenu();
+
+            }
+
+            void SairMundo()
+            {
+                Console.WriteLine();
+            }
+
         }
     }
 }
